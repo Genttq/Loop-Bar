@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop Bar - Premium Lounge Bar Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo"><img src="assets/logo.png" alt="Loop Bar Logo" class="logo-img"> Loop Bar</a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="nav-link active" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('about')">About</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('products')">Products</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="hero active">
+        <div class="hero-bg"
+            style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('assets/wallpaper.jpg');">
+        </div>
+        <button class="slide-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="slide-btn next" onclick="changeSlide(1)">&#10095;</button>
+        <div class="slide-dots">
+            <span class="dot" onclick="currentSlide(0)" style="opacity: 1;"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+        <div class="hero-content">
+            <h1>Welcome to Loop Bar</h1>
+            <p>Experience the finest Lounge Bar in town</p>
+            <a href="#" class="cta-button" onclick="showPage('products')">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Container for dynamically loaded pages -->
+    <div id="pages-container"></div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Loop Bar. All rights reserved. Made with ❤️ and ☕</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

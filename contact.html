@@ -1,0 +1,102 @@
+<section id="contact" class="page-section">
+    <!-- Reservation Section -->
+    <div class="reservation-section">
+        <h2 class="section-title">Make a Reservation</h2>
+        <div class="reservation-content">
+            <div class="reservation-form">
+                <form onsubmit="handleReservation(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-name">Name</label>
+                            <input type="text" id="res-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-email">Email</label>
+                            <input type="email" id="res-email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-phone">Phone</label>
+                            <input type="tel" id="res-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-guests">Number of Guests</label>
+                            <input type="number" id="res-guests" min="1" max="20" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-date">Date</label>
+                            <input type="date" id="res-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-time">Time</label>
+                            <input type="time" id="res-time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="res-requests">Special Requests</label>
+                        <textarea id="res-requests"
+                            placeholder="Any dietary restrictions, seating preferences, etc."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Reserve Table</button>
+                </form>
+            </div>
+            <div class="reservation-info">
+                <div class="info-card">
+                    <h3>📅 Booking Hours</h3>
+                    <p>We accept reservations from 11:00 AM to 10:00 PM daily</p>
+                </div>
+                <div class="info-card">
+                    <h3>👥 Group Size</h3>
+                    <p>We can accommodate groups from 1 to 20 guests. For larger groups, please contact us directly.</p>
+                </div>
+                <div class="info-card">
+                    <h3>✅ Confirmation</h3>
+                    <p>You will receive a confirmation email within 2 hours of your reservation request.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Get In Touch Section -->
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-container">
+        <div class="contact-form">
+            <form onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+        <div class="contact-info">
+            <div class="info-card">
+                <h3>📍 Location</h3>
+                <p>Rruga Pavarsia 34<br>Prishtina<br>10000</p>
+            </div>
+            <div class="info-card">
+                <h3>📞 Contact</h3>
+                <p>Phone: +383 49 111 222<br>Email: info@floopbar.com</p>
+            </div>
+            <div class="info-card">
+                <h3>⏰ Hours</h3>
+                <p>Monday - Friday: 7:00 AM - 8:00 PM<br>Saturday - Sunday: 8:00 AM - 9:00 PM</p>
+            </div>
+        </div>
+    </div>
+</section>
